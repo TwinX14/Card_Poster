@@ -44,10 +44,12 @@ def change_custome():
         root.configure(bg="#F5F5F5")
         btn_style.config(bg="#F5F5F5", fg="black")
         titr_label.config(bg="#F5F5F5", fg="black")
+        error_label.config(bg="#F5F5F5", fg="black")
     else:
         root.configure(bg="#06004A")
         btn_style.config(bg="#06004A", fg="white")
         titr_label.config(bg="#06004A", fg="white")
+        error_label.config(bg="#06004A", fg="white")
 
     return current_custome
 
@@ -103,10 +105,10 @@ def load():
 
 titr_label = tk.Label(
     root, text="Sign In",
-    font=("Arial", 20, "bold"),
+    font=("Arial", 70, "bold"),
     fg="white", bg="#06004A"
 )
-titr_label.pack(padx=10, pady=30)
+titr_label.pack(padx=10, pady=100)
 
 
 name_entry = tk.Entry(
@@ -126,7 +128,7 @@ pass_entry.pack(padx=20, pady=20)
 
 btn_save = tk.Button(
     root, text="Enter",
-    font=("Arial", 9, "bold"),
+    font=("Arial", 15, "bold"),
     width=40, height=4,
     bg="green", fg="black",
     activebackground="light green",
@@ -140,7 +142,7 @@ error_label = tk.Label(
     font=("Arial", 20, "bold"),
     fg="white", bg="#06004A"
 )
-error_label.pack(padx=10, pady=30)
+error_label.pack(padx=10, pady=6)
 
 
 root.mainloop()
